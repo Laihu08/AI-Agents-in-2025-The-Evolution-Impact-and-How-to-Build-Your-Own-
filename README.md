@@ -1,5 +1,9 @@
 # 🚀 AI Agents: The Future of Intelligent Automation (2025 & Beyond)
 
+<p align="center">
+  <img src="docs/assets/project-banner.svg" width="880" alt="AI Agents in 2025: An illustrated guide to building AI agents">
+</p>
+
 **🔗 Repository:** [AI-Agents-Compound](https://github.com/Laihu08/Ai-Agents-Compound)
 
 In our previous discussion, we explored the foundational concepts of **AI Agents**. Now, let’s take it to the next level!
